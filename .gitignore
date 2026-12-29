@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/
+inputs/
+outputs/
+motions/
+new_audio/
+final_datapoints/
+*.mp4
+*.mov
+*.wav
+*.bvh
+*.npz

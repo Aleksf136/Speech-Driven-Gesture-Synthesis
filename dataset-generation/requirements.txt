@@ -1,0 +1,2 @@
+# Python standard library only.
+# FFmpeg and ffprobe are required system executables.
